@@ -2,7 +2,7 @@
 
 **ACM MAJU Vibe Coding Competition, 12 Nov 2026. Brief #3: Music Streaming Interface**
 
-**Team:** _Name (ID)_ · **Live:** _https://your-site.vercel.app_ · **Repo:** _https://github.com/you/vybe_
+**Developer:** Danial Ahmed · **Live:** https://music-steel-ten-29.vercel.app · **Repo:** https://github.com/Danial2210e/vybe
 
 Headline: **"Don't just hear it. Feel it."** The layout is inspired by music streaming apps (sidebar, mood chips, Quick picks, scrolling shelves). The style is our own: a 3D turntable scene: a spinning vinyl record, a tonearm and glossy 3D music notes that react to the music.
 
@@ -131,7 +131,13 @@ All artists, albums and songs are **fictional** (in `script.js`).
 | --- | --- |
 | Claude | Layout, CSS, player script, Three.js scene and shader, README draft |
 
-**What we checked or changed:** _(write YOUR real edits here; judges score this)_
+**What I checked and changed**
+- **Sound:** The first version sounded like a chiptune, so the music engine was rebuilt with drums, bass, chords, melody, reverb and a full song structure.
+- **Performance:** The 3D scene used too much battery and GPU. I added quality settings, a 30 fps battery saver and automatic pausing when the tab is hidden.
+- **Saved likes:** Clearing the browser cache deleted liked songs. They can now be exported, imported and shared by link.
+- **Player controls:** I added a 5-band equalizer, shuffle, repeat, a sleep timer and song uploads.
+- **Accessibility:** I checked the layout at 390px phone width, keyboard controls, visible focus, button labels and reduced-motion support.
+- **Content rights:** All songs, artists and lyrics are fictional or original, and the photos come from Unsplash.
 
 ## Limitation and next step
 - **Limitation:** the songs are generated tones, not real recordings.
